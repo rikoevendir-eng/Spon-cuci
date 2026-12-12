@@ -1,0 +1,6 @@
+{
+  "name": "faktanya-spons-kulkas",
+  "private": true,
+  "scripts": { "render": "node render.js" },
+  "dependencies": { "playwright": "1.49.1", "three": "0.128.0" }
+}
